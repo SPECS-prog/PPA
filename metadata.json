@@ -1,0 +1,6 @@
+{
+  "name": "P.P.A. App",
+  "description": "Mobile-first residential real estate appraisal field capture, inspection archive, and USPAP narrative report generator.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
